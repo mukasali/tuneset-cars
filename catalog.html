@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>Автопарк — все машины | Tuneset Cars</title>
+	<meta name="description" content="Аренда Lamborghini Urus, Porsche 911, Mercedes-AMG G63, BMW M5 и других премиальных авто в Алматы. Подача за 60 минут, онлайн-бронирование, скидки до 20%.">
+	<meta name="theme-color" content="#16a34a">
+	<meta property="og:title" content="Tuneset Cars — аренда премиальных авто">
+	<meta property="og:description" content="11 машин от $250 в сутки. Подача за 60 минут.">
+	<meta property="og:type" content="website">
+	<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='9' fill='%2316a34a'/><text x='16' y='22' font-family='Arial' font-weight='700' font-size='15' fill='white' text-anchor='middle'>TC</text></svg>">
+	<link rel="preconnect" href="https://fonts.googleapis.com">
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+	<link rel="stylesheet" href="./css/style.css">
+	<script>(function () { var t = localStorage.getItem('theme'); if (t) document.documentElement.dataset.theme = t; })();</script>
+</head>
+
+<body>
+	<a class="skip-link" href="#main">Перейти к содержимому</a>
+
+	<header class="header container">
+		<div class="header-bar">
+			<a class="logo" href="./index.html" aria-label="Tuneset Cars — на главную"><span class="logo-mark">TC</span><span>Tuneset <b>Cars</b></span></a>
+			<nav class="nav" aria-label="Основное меню">
+				<ul class="nav-list">
+					<li><a href="./catalog.html" aria-current="page">Автопарк</a></li>
+					<li><a href="./index.html#how">Как это работает</a></li>
+					<li><a href="./index.html#booking">Бронирование</a></li>
+					<li><a href="./index.html#faq">FAQ</a></li>
+					<li><a href="./index.html#contacts">Контакты</a></li>
+				</ul>
+			</nav>
+			<div class="header-actions">
+				<a class="icon-btn fav-link" href="./catalog.html?cat=fav" aria-label="Избранное">
+					<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"/></svg>
+					<span class="fav-count"></span>
+				</a>
+				<button class="icon-btn theme-toggle" type="button" aria-label="Сменить тему">
+					<svg class="moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg>
+					<svg class="sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg>
+				</button>
+				<a class="btn btn-primary btn-sm" href="./index.html#booking">Забронировать</a>
+				<button class="icon-btn burger" type="button" aria-label="Меню" aria-expanded="false">
+					<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+				</button>
+			</div>
+		</div>
+	</header>
+
+	<main id="main">
+		<section class="container page-head">
+			<nav class="breadcrumbs" aria-label="Хлебные крошки"><a href="./index.html">Главная</a><span>/</span><span>Автопарк</span></nav>
+			<h1 class="h1" style="font-size:clamp(36px,5vw,64px)">Автопарк</h1>
+			<p class="lead">Выбирай по типу кузова, мощности или бюджету. Нажми ❤, чтобы сохранить машину в избранное.</p>
+		</section>
+
+		<section class="container">
+			<div class="toolbar">
+				<div class="chips" id="chips" role="group" aria-label="Категории"></div>
+				<div class="toolbar-right">
+					<label class="search">
+						<span class="sr-only">Поиск</span>
+						<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3"/></svg>
+						<input class="input" type="search" id="search" placeholder="Марка или модель">
+					</label>
+					<label>
+						<span class="sr-only">Сортировка</span>
+						<select class="input" id="sort">
+							<option value="popular">Сначала популярные</option>
+							<option value="price-asc">Сначала дешевле</option>
+							<option value="price-desc">Сначала дороже</option>
+							<option value="power">Самые мощные</option>
+							<option value="accel">Самые быстрые</option>
+						</select>
+					</label>
+				</div>
+			</div>
+			<p class="results-info" id="results" aria-live="polite"></p>
+			<div class="cars-grid" id="catalog-grid"></div>
+			<noscript><p class="lead">Включи JavaScript, чтобы увидеть автопарк.</p></noscript>
+		</section>
+	</main>
+
+	<footer class="footer">
+		<div class="container">
+			<div class="footer-grid">
+				<div class="footer-about">
+					<a class="logo" href="./index.html"><span class="logo-mark">TC</span><span>Tuneset <b>Cars</b></span></a>
+					<p>Аренда премиальных и спортивных автомобилей в Алматы. С 2017 года.</p>
+				</div>
+				<div>
+					<h4>Автопарк</h4>
+					<ul class="footer-links">
+						<li><a href="./catalog.html?cat=sedan">Седаны</a></li>
+						<li><a href="./catalog.html?cat=suv">Внедорожники</a></li>
+						<li><a href="./catalog.html?cat=sport">Спорткары</a></li>
+						<li><a href="./catalog.html?cat=ev">Электро</a></li>
+					</ul>
+				</div>
+				<div>
+					<h4>Клиентам</h4>
+					<ul class="footer-links">
+						<li><a href="./index.html#how">Как это работает</a></li>
+						<li><a href="./index.html#booking">Бронирование</a></li>
+						<li><a href="./index.html#faq">FAQ</a></li>
+						<li><a href="https://bekturov.github.io/Lionel/projectmain.html">Машины второго сорта</a></li>
+					</ul>
+				</div>
+				<div>
+					<h4>Связь</h4>
+					<ul class="footer-links">
+						<li><a href="https://wa.me/77472017050">WhatsApp</a></li>
+						<li><a href="https://t.me/tuneset">Telegram</a></li>
+						<li><a href="https://instagram.com/tuneset">Instagram</a></li>
+					</ul>
+				</div>
+			</div>
+			<div class="footer-bottom">
+				<span>© <span id="year">2026</span> Tuneset Cars</span>
+				<span>Фото автомобилей: <a href="https://unsplash.com" target="_blank" rel="noopener">Unsplash</a></span>
+			</div>
+		</div>
+	</footer>
+
+	<script src="./js/cars.js"></script>
+	<script src="./js/main.js"></script>
+</body>
+
+</html>

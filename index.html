@@ -1,0 +1,384 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>Tuneset Cars — аренда премиальных и спортивных авто в Алматы</title>
+	<meta name="description" content="Аренда Lamborghini Urus, Porsche 911, Mercedes-AMG G63, BMW M5 и других премиальных авто в Алматы. Подача за 60 минут, онлайн-бронирование, скидки до 20%.">
+	<meta name="theme-color" content="#16a34a">
+	<meta property="og:title" content="Tuneset Cars — аренда премиальных авто">
+	<meta property="og:description" content="11 машин от $250 в сутки. Подача за 60 минут.">
+	<meta property="og:type" content="website">
+	<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='9' fill='%2316a34a'/><text x='16' y='22' font-family='Arial' font-weight='700' font-size='15' fill='white' text-anchor='middle'>TC</text></svg>">
+	<link rel="preconnect" href="https://fonts.googleapis.com">
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+	<link rel="stylesheet" href="./css/style.css">
+	<script>(function () { var t = localStorage.getItem('theme'); if (t) document.documentElement.dataset.theme = t; })();</script>
+</head>
+
+<body>
+	<a class="skip-link" href="#main">Перейти к содержимому</a>
+
+	<header class="header container">
+		<div class="header-bar">
+			<a class="logo" href="./index.html" aria-label="Tuneset Cars — на главную"><span class="logo-mark">TC</span><span>Tuneset <b>Cars</b></span></a>
+			<nav class="nav" aria-label="Основное меню">
+				<ul class="nav-list">
+					<li><a href="./catalog.html">Автопарк</a></li>
+					<li><a href="#how">Как это работает</a></li>
+					<li><a href="#booking">Бронирование</a></li>
+					<li><a href="#faq">FAQ</a></li>
+					<li><a href="#contacts">Контакты</a></li>
+				</ul>
+			</nav>
+			<div class="header-actions">
+				<a class="icon-btn fav-link" href="./catalog.html?cat=fav" aria-label="Избранное">
+					<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"/></svg>
+					<span class="fav-count"></span>
+				</a>
+				<button class="icon-btn theme-toggle" type="button" aria-label="Сменить тему">
+					<svg class="moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg>
+					<svg class="sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg>
+				</button>
+				<a class="btn btn-primary btn-sm" href="#booking">Забронировать</a>
+				<button class="icon-btn burger" type="button" aria-label="Меню" aria-expanded="false">
+					<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+				</button>
+			</div>
+		</div>
+	</header>
+
+	<main id="main">
+		<!-- ===== Главный экран ===== -->
+		<section class="hero">
+			<div class="container hero-grid">
+				<div class="hero-text">
+					<span class="eyebrow">Аренда авто в Алматы</span>
+					<h1 class="h1">Твоя <span class="accent-text" style="white-space:nowrap">турбо&#8209;пушка</span> на сегодня</h1>
+					<p class="lead">Премиальные и спортивные автомобили без лишней бюрократии. Выбери машину, оставь заявку — привезём ключи за 60 минут.</p>
+					<div class="hero-cta">
+						<a class="btn btn-primary" href="./catalog.html">
+							Смотреть автопарк
+							<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+						</a>
+						<a class="btn btn-ghost" href="#booking">Рассчитать стоимость</a>
+					</div>
+					<div class="hero-stats">
+						<div><p class="stat-value"><span id="cars-count">11</span></p><p class="stat-label">машин в парке</p></div>
+						<div><p class="stat-value">60 мин</p><p class="stat-label">подача авто</p></div>
+						<div><p class="stat-value">24/7</p><p class="stat-label">на связи</p></div>
+					</div>
+				</div>
+
+				<div class="hero-visual">
+					<div class="hero-slides">
+						<div class="hero-caption">
+							<a class="hero-caption-link hero-caption-text" href="./catalog.html"></a>
+							<div class="hero-dots"></div>
+						</div>
+					</div>
+					<div class="floating-chip chip-1">
+						<span class="chip-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2 3 14h9l-1 8 10-12h-9l1-8z"/></svg></span>
+						<div><b>2,1 с до 100</b><span>Tesla Model S Plaid</span></div>
+					</div>
+					<div class="floating-chip chip-2">
+						<span class="chip-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg></span>
+						<div><b>Без залога*</b><span>для постоянных клиентов</span></div>
+					</div>
+				</div>
+			</div>
+		</section>
+
+		<div class="marquee" aria-hidden="true">
+			<div class="marquee-track">
+				<span>Lamborghini</span><span>Porsche</span><span>Mercedes-AMG</span><span>BMW M</span><span>Audi Sport</span><span>Range Rover</span><span>Tesla</span><span>Toyota</span>
+				<span>Lamborghini</span><span>Porsche</span><span>Mercedes-AMG</span><span>BMW M</span><span>Audi Sport</span><span>Range Rover</span><span>Tesla</span><span>Toyota</span>
+			</div>
+		</div>
+
+		<!-- ===== Автопарк ===== -->
+		<section class="section" id="cars">
+			<div class="container">
+				<div class="section-head reveal">
+					<div>
+						<span class="eyebrow">Автопарк</span>
+						<h2 class="h2">Популярные машины</h2>
+					</div>
+					<a class="btn btn-ghost" href="./catalog.html">Весь каталог →</a>
+				</div>
+				<div class="cars-grid" id="featured-grid"></div>
+				<noscript><p class="lead">Включи JavaScript, чтобы увидеть автопарк.</p></noscript>
+			</div>
+		</section>
+
+		<!-- ===== Почему мы ===== -->
+		<section class="section" id="why" style="padding-top:0">
+			<div class="container">
+				<div class="section-head reveal">
+					<div>
+						<span class="eyebrow">Почему мы</span>
+						<h2 class="h2">Аренда, какой она<br>должна быть в 2026</h2>
+					</div>
+				</div>
+				<div class="bento">
+					<div class="bento-item bento-wide bento-dark reveal">
+						<p class="big-number">60 мин</p>
+						<h3 class="h3">Подача куда угодно</h3>
+						<p>Привезём машину к дому, офису, отелю или прямо к выходу из аэропорта Алматы.</p>
+					</div>
+					<div class="bento-item bento-photo bento-tall reveal">
+						<img src="./img/cars/mercedes-g63-3-sm.webp" alt="Mercedes-AMG G63 в тоннеле" loading="lazy">
+						<div class="bento-content">
+							<h3 class="h3">Идеальное состояние</h3>
+							<p>Каждая машина проходит осмотр, заправку и детейлинг-мойку перед выдачей.</p>
+						</div>
+					</div>
+					<div class="bento-item reveal">
+						<span class="bento-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg></span>
+						<h3 class="h3">Без скрытых платежей</h3>
+						<p>Цена в калькуляторе — это итоговая цена.</p>
+					</div>
+					<div class="bento-item reveal">
+						<span class="bento-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.79 19.79 0 0 1 2.12 4.18 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg></span>
+						<h3 class="h3">Поддержка 24/7</h3>
+						<p>Отвечаем в WhatsApp и Telegram в любое время.</p>
+					</div>
+					<div class="bento-item reveal">
+						<span class="bento-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 5 5 19"/><circle cx="6.5" cy="6.5" r="2.5"/><circle cx="17.5" cy="17.5" r="2.5"/></svg></span>
+						<h3 class="h3">Скидки до 20%</h3>
+						<p>−10% от 3 суток и −20% от недели — автоматически.</p>
+					</div>
+					<div class="bento-item reveal">
+						<span class="bento-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></svg></span>
+						<h3 class="h3">Онлайн за 5 минут</h3>
+						<p>Паспорт и права — всё, что нужно.</p>
+					</div>
+				</div>
+			</div>
+		</section>
+
+		<!-- ===== Как это работает ===== -->
+		<section class="section" id="how" style="padding-top:0">
+			<div class="container">
+				<div class="section-head reveal">
+					<div>
+						<span class="eyebrow">Как это работает</span>
+						<h2 class="h2">Четыре шага до ключей</h2>
+					</div>
+				</div>
+				<ol class="steps">
+					<li class="step reveal"><h3 class="h3">Выбери машину</h3><p>Фильтруй по типу, цене и мощности в каталоге.</p></li>
+					<li class="step reveal"><h3 class="h3">Рассчитай цену</h3><p>Укажи даты и опции — итог посчитается сразу.</p></li>
+					<li class="step reveal"><h3 class="h3">Отправь заявку</h3><p>Заявка уйдёт в WhatsApp, менеджер подтвердит за 10 минут.</p></li>
+					<li class="step reveal"><h3 class="h3">Получи ключи</h3><p>Привезём машину, проверим документы — и поехали!</p></li>
+				</ol>
+			</div>
+		</section>
+
+		<!-- ===== Бронирование ===== -->
+		<section class="section" id="booking" style="padding-top:0">
+			<div class="container">
+				<div class="section-head reveal">
+					<div>
+						<span class="eyebrow">Бронирование</span>
+						<h2 class="h2">Рассчитай стоимость</h2>
+					</div>
+					<p class="lead">Цена пересчитывается на лету. Отправка откроет WhatsApp с уже заполненной заявкой.</p>
+				</div>
+
+				<div class="booking reveal">
+					<form class="booking-form" id="booking-form" novalidate>
+						<div class="field">
+							<label for="b-car">Автомобиль</label>
+							<select class="input" id="b-car" name="car"></select>
+						</div>
+						<div class="form-row">
+							<div class="field">
+								<label for="b-start">Начало аренды</label>
+								<input class="input" type="date" id="b-start" name="start" required>
+							</div>
+							<div class="field">
+								<label for="b-end">Возврат</label>
+								<input class="input" type="date" id="b-end" name="end" required>
+							</div>
+						</div>
+						<fieldset class="field" style="border:0">
+							<legend style="font-size:14px;font-weight:700;margin-bottom:8px">Дополнительно</legend>
+							<div class="checks">
+								<label class="check"><input type="checkbox" name="extras" value="delivery"> Доставка (+$30)</label>
+								<label class="check"><input type="checkbox" name="extras" value="insurance"> Полная страховка (+$40/сут)</label>
+								<label class="check"><input type="checkbox" name="extras" value="driver"> Водитель (+$80/сут)</label>
+								<label class="check"><input type="checkbox" name="extras" value="child"> Детское кресло (+$10/сут)</label>
+							</div>
+						</fieldset>
+						<div class="field">
+							<label for="b-name">Как к тебе обращаться</label>
+							<input class="input" type="text" id="b-name" name="name" autocomplete="given-name" placeholder="Имя" required minlength="2">
+						</div>
+						<div class="field">
+							<label for="b-comment">Комментарий <span style="color:var(--muted);font-weight:500">(необязательно)</span></label>
+							<textarea class="input" id="b-comment" name="comment" placeholder="Например: нужна подача в аэропорт к 9:00"></textarea>
+						</div>
+					</form>
+
+					<aside class="booking-summary" aria-live="polite">
+						<div class="summary-car">
+							<img id="s-img" src="" alt="" width="96" height="68">
+							<div><b id="s-name"></b><br><small id="s-days"></small></div>
+						</div>
+						<div class="summary-lines" id="s-lines"></div>
+						<div class="summary-total"><span>Итого</span><strong id="s-total">$0</strong></div>
+						<p class="summary-note">Окончательную стоимость подтвердит менеджер. Возвращаемый залог зависит от модели.</p>
+						<button class="btn btn-primary btn-block" type="submit" form="booking-form">
+							<svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.47 14.38c-.3-.15-1.75-.86-2.02-.96-.27-.1-.47-.15-.67.15-.2.3-.77.96-.94 1.16-.17.2-.35.22-.64.07-.3-.15-1.25-.46-2.38-1.47-.88-.79-1.47-1.76-1.65-2.05-.17-.3-.02-.46.13-.6.13-.14.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.03-.52-.07-.15-.67-1.6-.92-2.2-.24-.58-.49-.5-.67-.5h-.57c-.2 0-.52.07-.8.37-.27.3-1.04 1.02-1.04 2.48s1.07 2.88 1.21 3.08c.15.2 2.1 3.2 5.08 4.49.71.3 1.27.49 1.7.63.71.22 1.36.19 1.87.12.57-.09 1.75-.72 2-1.41.25-.7.25-1.29.17-1.41-.07-.13-.27-.2-.57-.35zM12 21.5a9.4 9.4 0 0 1-4.8-1.31l-.34-.2-3.56.93.95-3.47-.22-.36A9.43 9.43 0 1 1 12 21.5zm8.03-17.53A11.3 11.3 0 0 0 2.24 17.6L.67 23.33l5.86-1.54a11.28 11.28 0 0 0 5.47 1.4 11.3 11.3 0 0 0 8.03-19.22z"/></svg>
+							Отправить в WhatsApp
+						</button>
+					</aside>
+				</div>
+			</div>
+		</section>
+
+		<!-- ===== FAQ ===== -->
+		<section class="section" id="faq" style="padding-top:0">
+			<div class="container">
+				<div class="section-head reveal" style="justify-content:center;text-align:center">
+					<div style="justify-items:center">
+						<span class="eyebrow">FAQ</span>
+						<h2 class="h2">Частые вопросы</h2>
+					</div>
+				</div>
+				<div class="faq">
+					<details class="reveal" open>
+						<summary>Какие требования к водителю?</summary>
+						<p>Возраст от 23 лет и водительский стаж от 3 лет. Для Lamborghini и Porsche — от 25 лет и стаж от 5 лет. Нужны паспорт (или удостоверение личности) и права.</p>
+					</details>
+					<details class="reveal">
+						<summary>Нужен ли залог?</summary>
+						<p>Да, возвращаемый залог зависит от модели и списывается только при повреждениях или штрафах. Для постоянных клиентов возможна аренда без залога.</p>
+					</details>
+					<details class="reveal">
+						<summary>Есть ли ограничение по пробегу?</summary>
+						<p>В стоимость входит 200 км в сутки. Дополнительный пробег оплачивается отдельно — точную цену подскажет менеджер.</p>
+					</details>
+					<details class="reveal">
+						<summary>Можно выехать за город — в горы, на Чарын, на Капшагай?</summary>
+						<p>Да, в пределах Казахстана. Для поездок по бездорожью рекомендуем Land Cruiser 300, G 63 или Range Rover Sport.</p>
+					</details>
+					<details class="reveal">
+						<summary>Как оплатить?</summary>
+						<p>Наличными, переводом или картой при получении автомобиля. Предоплата не нужна.</p>
+					</details>
+					<details class="reveal">
+						<summary>Что делать при ДТП?</summary>
+						<p>Сразу позвоните нам — поддержка работает 24/7. Мы поможем с оформлением и, если нужно, подменим автомобиль.</p>
+					</details>
+				</div>
+			</div>
+		</section>
+
+		<!-- ===== Контакты ===== -->
+		<section class="section" id="contacts" style="padding-top:0">
+			<div class="container">
+				<div class="section-head reveal">
+					<div>
+						<span class="eyebrow">Контакты</span>
+						<h2 class="h2">Связаться с нами</h2>
+					</div>
+				</div>
+				<div class="contacts-grid">
+					<div class="contact-list reveal">
+						<a class="contact-item" href="tel:+77472017050">
+							<span class="contact-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.79 19.79 0 0 1 2.12 4.18 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg></span>
+							<span><small>Позвонить</small><b>+7 747 201 70 50</b></span>
+						</a>
+						<a class="contact-item" href="https://wa.me/77472017050" target="_blank" rel="noopener">
+							<span class="contact-icon"><img src="./img/wa.png" alt=""></span>
+							<span><small>WhatsApp</small><b>Написать в WhatsApp</b></span>
+						</a>
+						<a class="contact-item" href="https://t.me/tuneset" target="_blank" rel="noopener">
+							<span class="contact-icon"><img src="./img/telegram.png" alt=""></span>
+							<span><small>Telegram</small><b>@tuneset</b></span>
+						</a>
+						<a class="contact-item" href="https://instagram.com/tuneset" target="_blank" rel="noopener">
+							<span class="contact-icon"><img src="./img/inst.png" alt=""></span>
+							<span><small>Instagram</small><b>@tuneset</b></span>
+						</a>
+						<div class="contact-item">
+							<span class="contact-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg></span>
+							<span><small>Режим работы</small><b>Круглосуточно, без выходных</b></span>
+						</div>
+					</div>
+					<div class="map-card reveal">
+						<iframe src="https://yandex.kz/map-widget/v1/?ll=76.9122%2C43.2457&amp;z=16&amp;pt=76.9122%2C43.2457%2Cpm2gnm&amp;lang=ru_RU"
+							title="Карта: Tuneset Cars, Алматы, угол улиц Байзакова и Жамбыла" loading="lazy" allowfullscreen referrerpolicy="no-referrer-when-downgrade"></iframe>
+						<div class="map-pin">
+							<b>📍 Алматы, угол Байзакова и Жамбыла</b>
+							<span class="map-links">
+								<a href="https://yandex.kz/maps/?pt=76.9122,43.2457&amp;z=17&amp;l=map" target="_blank" rel="noopener">Яндекс Карты</a>
+								<a href="https://2gis.kz/almaty/geo/76.9122,43.2457" target="_blank" rel="noopener">2ГИС</a>
+								<a href="https://www.google.com/maps?q=43.2457,76.9122" target="_blank" rel="noopener">Google Maps</a>
+							</span>
+						</div>
+					</div>
+				</div>
+			</div>
+		</section>
+
+		<div class="container">
+			<div class="cta-band reveal">
+				<div>
+					<h2 class="h2">Готов прокатиться?</h2>
+					<p>Выбери машину сейчас — уже через час она будет у тебя.</p>
+				</div>
+				<a class="btn btn-primary" href="./catalog.html">Выбрать машину</a>
+			</div>
+		</div>
+	</main>
+
+	<footer class="footer">
+		<div class="container">
+			<div class="footer-grid">
+				<div class="footer-about">
+					<a class="logo" href="./index.html"><span class="logo-mark">TC</span><span>Tuneset <b>Cars</b></span></a>
+					<p>Аренда премиальных и спортивных автомобилей в Алматы. С 2017 года.</p>
+				</div>
+				<div>
+					<h4>Автопарк</h4>
+					<ul class="footer-links">
+						<li><a href="./catalog.html?cat=sedan">Седаны</a></li>
+						<li><a href="./catalog.html?cat=suv">Внедорожники</a></li>
+						<li><a href="./catalog.html?cat=sport">Спорткары</a></li>
+						<li><a href="./catalog.html?cat=ev">Электро</a></li>
+					</ul>
+				</div>
+				<div>
+					<h4>Клиентам</h4>
+					<ul class="footer-links">
+						<li><a href="./index.html#how">Как это работает</a></li>
+						<li><a href="./index.html#booking">Бронирование</a></li>
+						<li><a href="./index.html#faq">FAQ</a></li>
+						<li><a href="https://bekturov.github.io/Lionel/projectmain.html">Машины второго сорта</a></li>
+					</ul>
+				</div>
+				<div>
+					<h4>Связь</h4>
+					<ul class="footer-links">
+						<li><a href="https://wa.me/77472017050">WhatsApp</a></li>
+						<li><a href="https://t.me/tuneset">Telegram</a></li>
+						<li><a href="https://instagram.com/tuneset">Instagram</a></li>
+					</ul>
+				</div>
+			</div>
+			<div class="footer-bottom">
+				<span>© <span id="year">2026</span> Tuneset Cars</span>
+				<span>Фото автомобилей: <a href="https://unsplash.com" target="_blank" rel="noopener">Unsplash</a></span>
+			</div>
+		</div>
+	</footer>
+
+	<script src="./js/cars.js"></script>
+	<script src="./js/main.js"></script>
+</body>
+
+</html>

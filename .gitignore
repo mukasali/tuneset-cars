@@ -1,0 +1,6 @@
+# служебные файлы, на сайт не нужны
+.claude/
+_backup/
+Thumbs.db
+desktop.ini
+.DS_Store
